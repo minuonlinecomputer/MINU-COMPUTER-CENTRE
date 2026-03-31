@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINU COMPUTER CENTRE</title>
+
+<style>
+body{font-family:Arial;margin:0;background:#f4f6fb;}
+header{background:#000;color:#fff;text-align:center;padding:20px;}
+.container{padding:20px;}
+.card{background:#fff;padding:15px;margin:10px 0;border-radius:10px;}
+button,.whatsapp{
+display:block;width:100%;padding:10px;margin-top:10px;
+background:#007bff;color:#fff;border:none;text-decoration:none;
+border-radius:5px;text-align:center;
+}
+.whatsapp{background:#25D366;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>MINU COMPUTER CENTRE</h2>
+<p>Admission Open 2026</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>Basic Computer</h3>
+<p>₹1599</p>
+<a class="whatsapp" href="https://wa.me/917033351612">Enroll Now</a>
+</div>
+
+<div class="card">
+<h3>ADCA</h3>
+<p>₹3499</p>
+<a class="whatsapp" href="https://wa.me/917033351612">Enroll Now</a>
+</div>
+
+<h3>Student Form</h3>
+
+<input type="text" placeholder="Name">
+<input type="text" placeholder="Phone">
+<button>Submit</button>
+
+</div>
+
+</body>
+</html>
